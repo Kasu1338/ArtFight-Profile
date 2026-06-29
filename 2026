@@ -1,0 +1,245 @@
+
+  <!--COLOR GUIDE 
+To quickly change colors, find and replace all the hexcodes
+
+Background: #D2B6F6
+Main:       #A56EED
+Accent:     #6418C9
+
+-->
+
+<!-- CARD -->
+<img class='center' src='https://f2.toyhou.se/file/f2-toyhou-se/images/102368735_qLQrm5EU1oEXmRN.png'>
+   
+<!--INFO-->
+
+    <!--SUMMARY-->
+    <div class="row no-gutters my-2">
+    <div class="col-12 col-md-8 pr-md-1 mb-1 mb-md-0">
+        <div class="overflow-auto p-3 h-100" style="max-height:300px; overflow: auto; 
+        border-style: solid; border-width: 2px; border-radius:  5px; border-color:#6418C9;  background-color:#D2B6F6;">
+            <p class="text-center" style="color:#A56EED; font-size: 1.3rem; font-family: georgia;"> 
+                <b>  Welcome to my page!! </b>
+            </p>
+            <p class="text-center"><a href="https://docs.google.com/forms/d/e/1FAIpQLScMyv_3wSJvl4mYpXP2JjbfPqmkV9dIyFqUsh4qpJhzGmWlLA/viewform?usp=header" target="_blank" rel="noreferrer noopener"><img src="https://f2.toyhou.se/file/f2-toyhou-se/images/102781290_BRpudClKD51xiTG.gif"></a></p>
+     	     <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+     	     <p class="text-center" style="color:#A56EED; font-size: 0.8rem; font-family: georgia;">
+     	          Pronouns | Age | Etc.
+     	      </p>
+            <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+            <p textalign style='color:#6418C9'
+            
+            >Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            
+       
+        </div>
+    </div>
+    <!--SUMMARY-->
+    
+    <!--PREVIOUS YEARS STATS-->
+    <div class="col-12 col-md-2 pl-md-0 mt-1 mt-md-0" >
+        <div class="overflow-auto p-3 h-100  " style="max-height:300px; overflow: auto; border-style: solid; border-width: 2px; border-radius:  5px; border-color:#6418C9;  background-color:#D2B6F6;">
+           <p class="text-center " style="color:#A56EED; font-size: 1.3rem; font-family: georgia;"> 
+           
+      <b>   Teams </b>  </p>  
+        <hr class="mx-3 mb-1" style="border-top:1px solid; color:#6418C9;">
+        <p class='text-center' style='color:#6418C9'></p>
+        
+        <ul class='center' style='list-style-type:none;margin:0px;padding:0px;color:#6418C9;'>
+            <div>
+                <details name="teams">
+                  <summary> 
+                    <img class='text-emoticon' title='stamp_mystery' src='https://f2.toyhou.se/file/f2-toyhou-se/images/121873534_mF4ITYuKnDDBNoX.png' alt='stamp_mystery'>
+                    <i class="fa-solid fa-caret-down"></i>
+                  </summary>
+                        <p>Attacks: 0</p>
+                        <p>Defenses: 0</p>
+                        <p>Point Goal: 1500 </p>
+                        <p>Points Scored: 0</p>
+                </details> </div>
+                
+            <div>
+                <details name="teams">
+                  <summary> 
+                    <img class='text-emoticon' title='stamp_crystals' src='https://f2.toyhou.se/file/f2-toyhou-se/images/102884241_sVQavpGR6QTLI0u.png?1775603544' alt='stamp_crystals'>
+                    <i class="fa-solid fa-caret-down"></i>
+                  </summary>
+                      <p>Attacks: 25</p>
+                        <p>Defenses: 17</p>
+                        <p>Point Goal: 1000 </p>
+                        <p>Points Scored: 1136</p>
+                </details> </div>
+                
+           
+            <div>
+                <details name="teams">
+                  <summary> 
+                    <img class='text-emoticon' title='stamp_seafoam' src='https://f2.toyhou.se/file/f2-toyhou-se/images/83806057_3L19oWWkzIX1Gf2.png' alt='stamp_seafoam'>
+                    <i class="fa-solid fa-caret-down"></i>
+                  </summary>
+                        <p>Attacks: 16</p>
+                        <p>Defenses: 14</p>
+                        <p>Point Goal: 500 </p>
+                        <p>Points Scored: 717.25</p>
+                </details> </div>
+                
+            <div>
+                <details name="teams">
+                  <summary> 
+                    <img class='text-emoticon' title='stamp_werewolves' src='https://f2.toyhou.se/file/f2-toyhou-se/images/83806045_dvzhD5ZfFAmf9WE.png' alt='stamp_werewolves'>
+                    <i class="fa-solid fa-caret-down"></i>
+                  </summary>
+                        <p>Attacks: 14</p>
+                        <p>Defenses: 7</p>
+                        <p>Point Goal: 100 </p>
+                        <p>Points Scored: 267.25</p>
+                </details> </div>
+                
+        </ul>
+        </div>
+    </div>
+    <!--PREVIOUS YEAR STATS-->
+    
+    <!--THIRD COLUMN-->
+    <div class="col-12 col-md-2 pl-md-0 mt-1 mt-md-0" style="align-items:center" >
+        <div class="row-12 pl-md-1 mt-1 mt-md-0">
+            <div class="overflow-auto p-3 h-100  " style="max-height:500px; overflow: auto; border-style: solid; border-width: 2px; border-radius:  5px; border-color:#6418C9;  background-color:#D2B6F6;">
+                <p class="text-center " style="color:#A56EED; font-size: 1.1rem; font-family: georgia;"> 
+                  <b>   My Friends </b>  </p>  
+                    <hr class="mx-3 mb-1" style="border-top:1px solid; color:#6418C9;">
+                    <p class='text-center' style='color:#6418C9'>Lethelay</p>
+                    <p class='text-center' style='color:#6418C9'>Wookami</p>
+                    <p class='text-center' style='color:#6418C9'>SpookySnow</p>
+                    <p class='text-center' style='color:#6418C9'>Clam</p>
+                    <p class='text-center' style='color:#6418C9'>Verzs</p><p class='text-center' style='color:#6418C9'>Griffinflight</p>
+                    <p class='text-center' style='color:#6418C9'>Breakout</p>
+            </div>
+        </div>
+        <div class="row-12 pl-md-1 mt-1 mt-md-1">
+            <div class="overflow-auto p-3 h-100 " style="max-height:500px; overflow: auto; border-style: solid; border-width: 2px; border-radius:  5px; border-color:#6418C9;  background-color:#D2B6F6;font-size:1rem">
+                <p class='text-center' style='color:green'>
+                    Revenge <i class="fa-solid fa-circle-check"></i>
+                </p>
+                
+                <p class='text-center' style='color:red'> 
+                    Chains <i class="fa-solid fa-circle-xmark"></i>
+                </p>
+                <p class='text-center' style='color:yellow'>
+                    Friendly Fire <i class="fa-solid fa-circle-minus"></i>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+  <!--INFO-->
+  
+  
+
+<!-- CHARACTER DIRECTORY -->
+
+<div class="p-3 my-2    " style="border-style: solid; border-width: 2px; border-radius:  5px; border-color:#6418C9; background-color:#D2B6F6">
+    <p class="text-center " style="color:#A56EED; font-size: 1.3rem; font-family: georgia;"> 
+        <b>Character Directory</b>  
+    </p>  
+                <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+    <p class="text-center mx-3" style="font-size: 1rem; color:#6418C9 "> It's like if Artfight had folders! Sort your characters or point out favorites or unloved characters. <br> Tabs can be added or removed to your liking. Make sure all ids have 'user_' in front of them.
+    </p>
+         	      <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+
+    
+    <!--  TAB BUTTONS   -->
+    <div class='card-header bg-faded text-uppercase' style='background-color:#6418C9;'>
+      <ul class='nav nav-tabs card-header-tabs nav-justified' style='letter-spacing:1px; font-size: 1.0rem;'>
+        
+        <li class='nav-item'>
+          <a class='nav-link active' data-toggle='tab' href='#user_tab1' style='background-color:#D2B6F6'>
+            <span class='hidden-xs-down justify-content-between'>
+                <span class='hidden-xs-down'>Shared World</span>
+                <span class='hidden-xs-down'></span>
+            </span>
+          </a>
+        </li>
+        
+        <li class='nav-item'>
+          <a class='nav-link' data-toggle='tab' href='#user_tab2' style='background-color:#D2B6F6'>
+            <span class='hidden-xs-down justify-content-between'>
+                <span class='hidden-xs-down'>Favorites</span>
+                <span class='hidden-xs-down'></span>
+            </span>
+          </a>
+        </li>
+        
+        <li class='nav-item'>
+          <a class='nav-link' data-toggle='tab' href='#user_tab3' style='background-color:#D2B6F6'>
+            <span class='hidden-xs-down justify-content-between'>
+                <span class='hidden-xs-down'>New Additions</span>
+                <span class='hidden-xs-down'></span>
+            </span>
+          </a>
+        </li>
+
+        
+      </ul>
+    </div>
+    
+    <!-- BEGIN TAB CONTENT -->
+    <div class='tab-content' style='border-style:solid;border-color:#6418C9'>
+    
+      
+    <!--  TAB 1 CONTENT -->
+    
+      <div class='tab-pane active show' id='user_tab1'>
+        <div class='p-3' id='user_tab1' style='height:min-content; overflow:auto;'>
+            <p class="text-center mx-3" style='color:#6418C9;'>
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+            </p>
+                <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+            <!--CHARACTER 1-->
+            <a href="https://artfight.net/character/8520857.bud-rose" target="_blank" rel="noreferrer noopener"><img src="https://images.artfight.net/character/th_UmCinn9KREunmkKnK5KAEFOnIrECLlTGKhVvn8Egm48HQSqihSb0nREAO2cI.png?t=1780306370" alt="Bud Rose"></a>
+            
+            <!--CHARACTER 2-->
+            <a href="https://artfight.net/character/8521021.miriel-davull" target="_blank" rel="noreferrer noopener"><img src="https://images.artfight.net/character/th_wDpHbjDc4m3EhmTQ994ojEL3xGsw9VUbOarJgWbCDMoAwAWlfVGLpIqkkj8y.png?t=1780308412" alt="Miriel Dravull"></a>
+            
+            <!--CHARACTER 3-->
+            <a href="https://artfight.net/character/8557286.lance-ashwood" target="_blank" rel="noreferrer noopener"><img src="https://images.artfight.net/character/th_Xu6k2EfYKfCxdpI10sxMMTmXaeLp2U3dTBDblTbYWRBiwp3xrRHBJMwvkCG2.png?t=1780536375" alt="Lance Ashwood"></a>
+            
+            <!--CHARACTER 4-->
+            <a href="https://artfight.net/character/8550950.oblix" target="_blank" rel="noreferrer noopener"><img src="https://images.artfight.net/character/th_0xeLhTmWE9knysgh3wrdvNbxrrv0SpCKFfIMTK5QVfNSE0zBX8PATzxiFd1B.png?t=1780504347" alt="Oblix"></a>
+        </div>
+      </div>
+    
+    
+    <!--  TAB 2 CONTENT -->
+    
+      <div class='tab-pane' id='user_tab2'>
+        <div class='p-3' id='user_tab2' style='height:min-content; overflow:auto;'>
+             <p class="text-center mx-3" style='color:#6418C9;'>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </p>
+          <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+        </div>
+      </div>
+      
+    <!--  TAB 3 CONTENT -->
+    
+      <div class='tab-pane' id='user_tab3'>
+        <div class='p-3' id='user_tab3' style='height:min-content; overflow:auto;text-align: center;'>
+             <p class="text-center mx-3" style='color:#6418C9;'>
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+          <hr class="mx-3" style="border-top:1px solid; color:#6418C9;">
+          
+        </div>
+      </div>
+    </div> 
+    <!-- TAB CONTENT -->
+    
+    <!--RANDOM CHARACTER BUTTON-->
+    <div style="text-align:center;">
+    	<br>
+    	    <a href="https://sig.grumpybumpers.com/host/FandomLobster.gif" target="_blank" rel="noreferrer noopener"><img src="https://f2.toyhou.se/file/f2-toyhou-se/images/102780800_yAc2qAO6pWG1znq.gif" alt="102780800_yAc2qAO6pWG1znq.gif"></a>
+    	<br>
+    </div>
+    <!--RANDOM CHARACTER BUTTON-->
+</div>
+<!-- CHARACTER DIRECTORY -->
